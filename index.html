@@ -1,197 +1,372 @@
 <!DOCTYPE html>
-<html lang="pt">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>Privacy Policy – IMU Logger App</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <style>
-        body {
-            font-family: Arial, Helvetica, sans-serif;
-            line-height: 1.6;
-            margin: 40px;
-            max-width: 900px;
-        }
-        h1, h2, h3 {
-            color: #1a1a1a;
-        }
-        h1 {
-            margin-bottom: 0;
-        }
-        .updated {
-            color: #555;
-            margin-bottom: 30px;
-        }
-    </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Balanced Walk</title>
+  <style>
+    :root {
+      --primary: #2563EB;
+      --bg: #F5F7FB;
+      --card: #FFFFFF;
+      --text: #0F172A;
+      --muted: #475569;
+      --border: #E2E8F0;
+      --badge-bg: #EFF6FF;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 32px 16px 64px;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 32px;
+    }
+
+    h1 {
+      margin: 0 0 12px;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: var(--badge-bg);
+      color: var(--primary);
+      font-size: 0.875rem;
+      font-weight: 600;
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+
+    h2 {
+      margin: 30px 0 10px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 1.25rem;
+    }
+
+    h2:first-of-type {
+      border-top: none;
+      padding-top: 0;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 1.05rem;
+      color: var(--text);
+    }
+
+    p {
+      margin: 0 0 12px;
+      color: var(--muted);
+    }
+
+    ul, ol {
+      margin: 0 0 14px;
+      padding-left: 22px;
+      color: var(--muted);
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    code {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      padding: 1px 6px;
+      font-size: 0.9em;
+      color: var(--text);
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      main {
+        padding: 24px 20px;
+      }
+
+      h1 {
+        font-size: 1.6rem;
+      }
+    }
+  </style>
 </head>
 <body>
+  <main>
+    <h1>Privacy Policy – Balanced Walk</h1>
+    <div class="meta">
+      <span class="badge">Last updated: 2026-12-18</span>
+      <span class="badge">Policy version: 2</span>
+    </div>
 
-<h1>Privacy Policy – IMU Logger App</h1>
-<p class="updated"><strong>Last updated:</strong> 19 January 2026</p>
+    <h2>1. Introduction</h2>
+    <p>
+      Balanced Walk is an Android application that automatically records short samples of
+      human walking using the inertial sensors built into the phone. It exists to support
+      research into gait and leg length discrepancy.
+    </p>
+    <p>
+      This policy explains what is collected, why, on what legal basis, how long it is kept
+      and what rights you have, in accordance with the General Data Protection Regulation
+      (GDPR) and Google Play policies.
+    </p>
+    <p>
+      The application does not provide a medical diagnosis and does not replace a clinical
+      assessment.
+    </p>
 
-<h2>1. Introduction</h2>
-<p>
-IMU Logger App is a mobile application designed for the collection and analysis of
-human motion data using inertial sensors (IMU) available on Android devices.
-The application is intended for research, clinical, and academic purposes,
-particularly in the context of gait analysis and movement asymmetry studies.
-</p>
+    <h2>2. Who is responsible</h2>
+    <p>
+      Balanced Walk is an independent project run by a small research team. It is not
+      affiliated with any university, hospital or company, and it receives no commercial
+      funding.
+    </p>
+    <p>
+      The point of contact, acting as data controller, is Manuel Sampaio, reachable at
+      <a href="mailto:vilhenasampaio@gmail.com">vilhenasampaio@gmail.com</a>. Access to the
+      collected data is limited to the research team and the data-science specialist
+      analysing the dataset.
+    </p>
 
-<p>
-This Privacy Policy explains what data is collected, how it is used, how it is stored,
-and what rights users have, in accordance with the General Data Protection Regulation (GDPR)
-and Google Play policies.
-</p>
+    <h2>3. What is collected</h2>
 
-<h2>2. Data Collected</h2>
+    <h3>3.1 Health and profile information you provide</h3>
+    <p>On first use the application asks once for:</p>
+    <ul>
+      <li>Age, height, gender, dominant side and where you usually carry your phone.</li>
+      <li>Whether you have kyphosis, scoliosis or lordosis.</li>
+      <li>Whether you have a shorter limb, knee disorder, ankle disorder, plantar fasciitis or a calcaneal spur, and on which side.</li>
+      <li>Optionally, if your leg length discrepancy has been measured: the difference in millimetres, which leg is shorter, how and by whom it was measured, the year it was measured, and whether you usually wear a shoe lift or raised insole (in millimetres).</li>
+    </ul>
+    <p>
+      The answers about clinical conditions are <strong>health data</strong>, a special
+      category of personal data under Article 9 GDPR. They are used to interpret the motion
+      recordings and can be reviewed or changed at any time in the application.
+    </p>
 
-<h3>2.1 Participant Profile Data</h3>
-<p>
-When the application is used for the first time, the participant may be asked to provide
-the following information:
-</p>
-<ul>
-    <li>Age</li>
-    <li>Height (in centimeters)</li>
-    <li>Gender (Male, Female, None of the options, Prefer not to say)</li>
-    <li>Dominant leg (Left or Right)</li>
-</ul>
+    <h3>3.2 Automatic motion data</h3>
+    <p>
+      After one-time setup, the application runs automatically in the background and selects
+      six random moments per 24-hour day. At each moment it listens for movement via the
+      phone's low-power hardware motion trigger; if movement is detected, it records for
+      10 minutes at 100 Hz:
+    </p>
+    <ul>
+      <li>Accelerometer, gyroscope, magnetometer, linear acceleration, gravity and orientation quaternions.</li>
+      <li>Step detection events and step counter (which require the Physical Activity permission).</li>
+      <li>Derived flags indicating whether you were walking, turning, or whether a sensor gap occurred.</li>
+    </ul>
+    <p>
+      If a 10-minute recording contains fewer than 30 seconds of detected walking (for
+      example, riding in a car or moving the phone on a desk), it is deleted immediately on
+      the device and is never uploaded.
+    </p>
 
-<p>
-This information is used exclusively to improve the interpretation of biomechanical data
-and can be edited later through the application interface.
-</p>
+    <h3>3.3 Walking speed and background location permission</h3>
+    <p>
+      During a 10-minute recording, the application opens a location update request via
+      Android's location service. This serves two purposes:
+    </p>
+    <ol>
+      <li>
+        <strong>Preventing background suspension:</strong> Android device manufacturers
+        freeze background apps shortly after the screen turns off, which breaks continuous
+        sensor recording in a pocket unless an active location request is held. Because
+        recordings begin automatically while the screen is off, the application requests
+        background location access ("Allow all the time").
+      </li>
+      <li>
+        <strong>Walking speed:</strong> gait symmetry varies with walking speed, so the
+        application records the scalar speed in metres per second (<code>speed_mps</code>)
+        reported by the location provider.
+      </li>
+    </ol>
+    <p>
+      <strong>Geographic coordinates (<code>latitude</code>, <code>longitude</code>,
+      altitude or address) are never read, stored or transmitted by the application.</strong>
+      Only walking speed is written to the file.
+    </p>
 
-<h3>2.2 Sensor and Motion Data</h3>
-<p>
-During data recording sessions, the application may collect:
-</p>
-<ul>
-    <li>Accelerometer data</li>
-    <li>Gyroscope data</li>
-    <li>Magnetometer data</li>
-    <li>Linear acceleration</li>
-    <li>Gravity vector</li>
-    <li>Orientation (quaternions)</li>
-    <li>Step detection events</li>
-    <li>Relative timestamps</li>
-</ul>
+    <h3>3.4 Technical information</h3>
+    <p>
+      Phone manufacturer and model, Android version, application version, sensor hardware
+      characteristics (name, vendor, resolution, range and sampling rate), permission status,
+      and per-session quality metrics (duration, sample count, gap statistics and counts of
+      skipped or idle windows).
+    </p>
 
-<p>
-These data are strictly related to motion analysis and do not contain direct personal identifiers.
-</p>
+    <h3>3.5 Record of your consent</h3>
+    <p>
+      The version of this policy you accepted (<code>consent_version</code>) and the UTC
+      timestamp at which you accepted it, stored with every recording so it remains clear
+      which terms each file was collected under.
+    </p>
 
-<h3>2.3 Technical and Calibration Data</h3>
-<p>
-The application may also store technical metadata such as:
-</p>
-<ul>
-    <li>Device identifier (Android device ID)</li>
-    <li>Device placement (e.g., pocket location)</li>
-    <li>Initial foot used during calibration</li>
-</ul>
+    <h2>4. What is never collected</h2>
+    <p>
+      The application does not ask for or access your name, e-mail address, telephone number,
+      postal address, GPS coordinates or location history, microphone, camera, contacts or
+      any account. It contains no advertising and no third-party analytics SDKs.
+    </p>
 
-<p>
-The device identifier is a technical identifier provided by the Android system and
-does not reveal the user's identity, phone number, or contact information.
-</p>
+    <h2>5. How you are identified</h2>
+    <p>
+      On first use the application generates a random identifier (a UUID) and stores it on
+      the device. It is <strong>not</strong> the Android device identifier and is not derived
+      from your phone or from anything about you.
+    </p>
+    <p>
+      This code accompanies every recording so that sessions from the same participant can be
+      grouped together in the research dataset. It is shown on the consent screen and under
+      <strong>Privacy and data</strong> in the application menu.
+    </p>
+    <p>
+      It is the only link between you and your recordings, and therefore the only means by
+      which they can be located if you ask for them to be deleted. Keep it if you think you
+      may want to request deletion later.
+    </p>
 
-<h2>3. Data Storage</h2>
+    <h2>6. Purpose</h2>
+    <p>
+      The data is used solely to develop and evaluate machine-learning algorithms that
+      estimate, from the way a person walks, whether one leg is longer than the other and by
+      how much. Results may appear in scientific or technical publications in aggregate form
+      only; individual recordings are never published.
+    </p>
+    <p>
+      The data is not used for advertising, marketing or commercial profiling, and is not
+      sold.
+    </p>
 
-<h3>3.1 Local Storage</h3>
-<p>
-Collected data are initially stored locally on the device in CSV files.
-Each file contains metadata in the first line followed by time-series sensor data.
-</p>
+    <h2>7. Legal basis</h2>
+    <p>
+      Health data is processed on the basis of your <strong>explicit consent</strong>, given
+      on the consent screen shown before any data is collected: Article 6(1)(a) and
+      Article 9(2)(a) GDPR.
+    </p>
+    <p>
+      You may withdraw your consent at any time. Withdrawal does not affect the lawfulness of
+      processing carried out before it.
+    </p>
 
-<h3>3.2 Remote Storage</h3>
-<p>
-When an internet connection is available, CSV files may be uploaded automatically
-to a remote storage service (Supabase Storage) for backup and further analysis.
-</p>
+    <h2>8. Storage and uploads</h2>
+    <p>
+      Recordings are first written locally on the phone. Uploads occur <strong>only over
+      Wi-Fi</strong> (unmetered networks), never over mobile data. Each file is compressed
+      (gzip) and transmitted over HTTPS to a private Supabase project hosted in the European
+      Union. Once uploaded, the local file is immediately deleted from the phone.
+    </p>
+    <p>
+      Because the Supabase project is hosted in the European Union, data is not transferred
+      outside the European Economic Area.
+    </p>
 
-<h2>4. Purpose of Data Processing</h2>
-<p>
-The collected data are used exclusively for:
-</p>
-<ul>
-    <li>Scientific and academic research</li>
-    <li>Human movement and gait analysis</li>
-    <li>Biomechanical pattern analysis</li>
-    <li>Detection and study of movement asymmetries</li>
-    <li>Development, testing, and validation of motion analysis algorithms</li>
-</ul>
+    <h2>9. How long it is kept</h2>
+    <p>
+      Recordings are kept for at most <strong>five years</strong> from the date they were
+      made. Within that period they remain linked to your random participant code, which
+      allows us to locate and delete them upon request.
+    </p>
+    <p>
+      At the end of the five years the participant code is removed from recordings that
+      remain useful for research, rendering them anonymous. Anything no longer needed is
+      deleted.
+    </p>
+    <p>
+      Android backup rules are configured so that only your participant code survives a
+      reinstallation, while your health answers and consent record do not. Reinstalling on a
+      new phone therefore asks for your consent again.
+    </p>
 
-<p>
-The application does not provide medical diagnoses and is not intended to replace
-professional clinical assessment.
-</p>
+    <h2>10. Who else has access</h2>
+    <p>
+      Supabase acts as a data processor, hosting the database and object storage. Beyond
+      Supabase, access is limited to the data controller and the research/ML team described
+      in section 2. No data is shared with third parties for commercial purposes.
+    </p>
 
-<p>
-The data are not used for advertising, marketing, or commercial profiling.
-</p>
+    <h2>11. Your rights</h2>
+    <p>
+      You have the right to request access to your data, correction of inaccurate data,
+      erasure, restriction of or objection to processing, and the right to withdraw consent
+      at any time.
+    </p>
+    <p>
+      To exercise any of these rights, send your participant code to
+      <a href="mailto:vilhenasampaio@gmail.com">vilhenasampaio@gmail.com</a>. You can prepare
+      this e-mail directly from <strong>Privacy and data → Request deletion of my data</strong>
+      inside the app.
+    </p>
+    <p>
+      Withdrawing consent inside the application stops all scheduled collection immediately,
+      cancels pending uploads, clears your local profile and deletes every recording still on
+      the phone. Recordings already uploaded are deleted upon request.
+    </p>
+    <p>
+      Because recordings carry no personally identifying information, the participant code is
+      the only way to locate your records.
+    </p>
+    <p>
+      You also have the right to lodge a complaint with a supervisory authority. In Portugal
+      this is the Comissão Nacional de Proteção de Dados (CNPD), at
+      <a href="https://www.cnpd.pt" target="_blank" rel="noopener noreferrer">https://www.cnpd.pt</a>.
+    </p>
 
-<h2>5. Data Sharing</h2>
-<p>
-The application does not sell or share data with third parties for commercial purposes.
-Access to the data is limited to authorized researchers or developers involved in the project.
-Any publication or analysis uses anonymized or aggregated data whenever possible.
-</p>
+    <h2>12. Security</h2>
+    <p>
+      All data is transmitted over HTTPS. No method of electronic storage or transmission is
+      completely secure, and we continually review our safeguards as the study scales.
+    </p>
 
-<h2>6. Legal Basis</h2>
-<p>
-Data processing is based on:
-</p>
-<ul>
-    <li>User consent (Article 6(1)(a) GDPR)</li>
-    <li>Scientific research purposes (Article 9(2)(j) GDPR)</li>
-</ul>
+    <h2>13. Minors</h2>
+    <p>
+      The study is open to adults only. Before any collection begins, the application asks you
+      to confirm that you are 18 years of age or older, and does not accept an age below 18
+      in the profile form. The application is not directed at children and must not be used
+      by them.
+    </p>
 
-<h2>7. Data Retention</h2>
-<p>
-Data are retained only for as long as necessary to fulfill the purposes described in this policy.
-Users may request data deletion where technically and legally possible.
-Uninstalling the application removes locally stored data from the device.
-</p>
-
-<h2>8. User Rights</h2>
-<p>
-In accordance with GDPR, users have the right to:
-</p>
-<ul>
-    <li>Access their data</li>
-    <li>Request correction of inaccurate data</li>
-    <li>Request deletion of data</li>
-    <li>Withdraw consent at any time</li>
-    <li>Restrict or object to data processing</li>
-</ul>
-
-<h2>9. Data Security</h2>
-<p>
-Reasonable technical and organizational measures are implemented to protect user data,
-including local application storage, secure transmission, and restricted access.
-However, no method of electronic storage or transmission is completely secure.
-</p>
-
-<h2>10. Children</h2>
-<p>
-The application may be used by minors only under the supervision of a legal guardian,
-particularly in clinical or research settings.
-</p>
-
-<h2>11. Changes to This Policy</h2>
-<p>
-This Privacy Policy may be updated periodically. Any changes will be reflected on this page
-with an updated revision date.
-</p>
-
-<h2>12. Contact</h2>
-<p>
-For questions regarding this Privacy Policy or data processing, please contact:
-</p>
-<p>
-<strong>Project owner / researcher:</strong> Manuel Sampaio<br>
-<strong>Email:</strong> vilhenasampaio@gmail.com
-</p>
-
+    <h2>14. Changes to this policy</h2>
+    <p>
+      If what is collected or why it is collected changes, the policy version number is
+      increased and the application asks for your explicit consent again. The revision date at
+      the top is updated accordingly.
+    </p>
+  </main>
 </body>
 </html>
